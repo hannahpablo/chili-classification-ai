@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:
+    radial-gradient(
+        circle at top left,
+        #2e1a1e,
+        #21161a 55%
+    );
+    color:#f7e9e9;
+    overflow-x:hidden;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+.navbar{
+    width:100%;
+    padding:26px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:
+    1px solid rgba(240,92,106,0.1);
+    backdrop-filter:blur(20px);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:1.2rem;
+    font-weight:700;
+    color:#f7e9e9;
+}
+
+.logo i{
+    color:#f05c6a;
+}
+
+.nav-links{
+    display:flex;
+    gap:35px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#c9a8ad;
+    font-size:0.95rem;
+    transition:0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active{
+    color:#f05c6a;
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero{
+    width:86%;
+    margin:40px auto 30px auto;
+}
+
+.hero small{
+    letter-spacing:3px;
+    color:#c9a8ad;
+}
+
+.hero h1{
+    font-size:4rem;
+    letter-spacing:-3px;
+    margin-top:10px;
+    background:linear-gradient(to right,#ef1d26,#f05c6a);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    display:inline-block;
+}
+
+.hero p{
+    color:#c9a8ad;
+    margin-top:15px;
+}
+
+/* ========================= */
+/* FILTERS */
+/* ========================= */
+
+.filters{
+    width:86%;
+    margin:0 auto 40px auto;
+
+    display:flex;
+    gap:20px;
+}
+
+.filters input,
+.filters select{
+    background:
+    rgba(86,14,15,0.2);
+
+    border:
+    1px solid rgba(240,92,106,0.15);
+
+    color:#f7e9e9;
+
+    padding:16px 18px;
+
+    border-radius:16px;
+
+    outline:none;
+
+    font-family:'Inter',sans-serif;
+}
+
+.filters input{
+    flex:1;
+}
+
+.filters input::placeholder{
+    color:#7a5560;
+}
+
+/* ========================= */
+/* GRID */
+/* ========================= */
+
+.history-grid{
+    width:86%;
+    margin:0 auto 70px auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:24px;
+}
+
+/* ========================= */
+/* CARD */
+/* ========================= */
+
+.history-card{
+    background:#2e1a1e;
+
+    border:
+    1px solid rgba(240,92,106,0.1);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    transition:0.3s;
+}
+
+.history-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 40px rgba(239,29,38,0.12);
+}
+
+/* ========================= */
+/* IMAGE */
+/* ========================= */
+
+.history-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    background:#1a0e10;
+    padding:12px;
+    display:block;
+}
+
+/* ========================= */
+/* CONTENT */
+/* ========================= */
+
+.history-content{
+    padding:22px;
+}
+
+.history-content h2{
+    margin-bottom:12px;
+    font-size:1.6rem;
+    color:#f7e9e9;
+}
+
+.meta{
+    color:#c9a8ad;
+    margin-bottom:8px;
+}
+
+/* ========================= */
+/* ACTIONS */
+/* ========================= */
+
+.card-actions{
+    margin-top:18px;
+}
+
+.delete-btn{
+    width:100%;
+    border:none;
+    padding:14px;
+    border-radius:14px;
+    cursor:pointer;
+    font-weight:600;
+    background:#560e0f;
+    color:#f7e9e9;
+    transition:0.3s;
+    font-family:'Inter',sans-serif;
+}
+
+.delete-btn:hover{
+    background:#ef1d26;
+    color:white;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:1100px){
+
+    .history-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+}
+
+@media(max-width:700px){
+
+    .history-grid{
+        grid-template-columns:1fr;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+}
+
+/* ========================= */
+/* DROPDOWN */
+/* ========================= */
+
+.filters select{
+    color:#f7e9e9;
+    background:#2e1a1e;
+}
+
+.filters select option{
+    background:#2e1a1e;
+    color:#f7e9e9;
+}

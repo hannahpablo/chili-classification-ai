@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Chili Detection</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/css/detect.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- NAVBAR -->
+    <!-- ========================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-pepper-hot"></i>
+
+            <span>ChiliVision AI</span>
+
+        </div>
+
+        <div class="nav-links">
+
+            <a href="/">
+                Home
+            </a>
+
+            <a
+                href="/detect"
+                class="active"
+            >
+                Detection
+            </a>
+
+            <a href="/history">
+                History
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- ========================= -->
+    <!-- MAIN CONTAINER -->
+    <!-- ========================= -->
+
+    <div class="container">
+
+        <!-- ========================= -->
+        <!-- LEFT PANEL -->
+        <!-- ========================= -->
+
+        <div class="left-panel">
+
+            <div class="panel-header">
+
+                <h1>
+                    Chili Detection
+                </h1>
+
+                <p>
+                    Upload an image and draw ROI
+                    for AI-powered chili detection.
+                </p>
+
+            </div>
+
+            <!-- FORM -->
+
+            <form
+                id="detectForm"
+                enctype="multipart/form-data"
+            >
+
+                <!-- UPLOAD -->
+
+                <label class="upload-box">
+
+                    <input
+                        type="file"
+                        name="image"
+                        id="imageInput"
+                        accept="image/*"
+                        required
+                    >
+
+                    <div class="upload-content">
+
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                        <h3>
+                            Upload Chili Image
+                        </h3>
+
+                        <p>
+                            Click to browse image
+                        </p>
+
+                    </div>
+
+                </label>
+
+                <!-- CANVAS -->
+
+                <div class="canvas-wrapper">
+
+                    <canvas id="canvas"></canvas>
+
+                    <div
+                        class="canvas-placeholder"
+                        id="canvasPlaceholder"
+                    >
+
+                        <i class="fa-solid fa-image"></i>
+
+                        <p>
+                            Uploaded image preview appears here
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- ROI -->
+
+                <input
+                    type="hidden"
+                    name="x"
+                    id="xInput"
+                >
+
+                <input
+                    type="hidden"
+                    name="y"
+                    id="yInput"
+                >
+
+                <input
+                    type="hidden"
+                    name="w"
+                    id="wInput"
+                >
+
+                <input
+                    type="hidden"
+                    name="h"
+                    id="hInput"
+                >
+
+                <!-- BUTTON -->
+                <button
+                    type="submit"
+                    class="detect-btn"
+                >
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Run Detection
+                </button>
+
+                <button
+                    type="button"
+                    class="new-btn"
+                    id="newImageBtn"
+                >
+
+                    <i class="fa-solid fa-rotate-right"></i>
+                    New Image
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- ========================= -->
+        <!-- RIGHT PANEL -->
+        <!-- ========================= -->
+
+        <div class="right-panel">
+
+            <!-- STATUS -->
+
+            <div class="result-card">
+
+                <h2>Status</h2>
+
+                <div
+                    class="status"
+                    id="statusText"
+                >
+                    Waiting
+                </div>
+
+            </div>
+
+            <!-- PREDICTION -->
+
+            <div class="result-card">
+
+                <h2>Prediction</h2>
+
+                <h1 id="predictionText">
+                    ---
+                </h1>
+
+            </div>
+
+            <!-- CONFIDENCE -->
+
+            <div class="result-card">
+
+                <h2>Confidence</h2>
+
+                <h1 id="confidenceText">
+                    --%
+                </h1>
+
+            </div>
+
+            <!-- GRADCAM -->
+
+            <div class="result-card">
+
+                <h2>GradCAM</h2>
+
+                <div
+                    class="gradcam-preview"
+                    id="gradcamPreview"
+                >
+
+                    Waiting for prediction...
+
+                </div>
+
+            </div>
+
+            <!-- SAVE -->
+
+            <button
+                class="save-btn"
+                id="saveBtn"
+            >
+
+                <i class="fa-solid fa-bookmark"></i>
+
+                Save Result
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- HISTORY SECTION -->
+    <!-- ========================= -->
+
+    <section class="history-wrapper">
+
+        <div class="history-top">
+
+            <h1>
+                Recent Detection History
+            </h1>
+
+            <a href="/history">
+
+                View Full History
+
+            </a>
+
+        </div>
+
+        <div
+            class="history-list"
+            id="historyList"
+        >
+
+            <!-- JS INSERTS HERE -->
+
+        </div>
+
+    </section>
+
+    <!-- JS -->
+
+    <script src="/static/js/detect.js"></script>
+
+</body>
+
+</html>

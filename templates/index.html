@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>ChiliVision AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+</head>
+
+<body>
+
+    <!-- ===================== -->
+    <!-- NAVBAR -->
+    <!-- ===================== -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-pepper-hot"></i>
+            <span>ChiliVision AI</span>
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="/">Home</a></li>
+
+            <li><a href="/detect">Detection</a></li>
+
+            <li><a href="/history">History</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- ===================== -->
+    <!-- HERO -->
+    <!-- ===================== -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <div class="badge">
+                <i class="fa-solid fa-brain"></i>
+                Deep Learning Powered
+            </div>
+
+            <h1>
+                AI-Powered <br>
+                <span>Chili Detection</span>
+            </h1>
+
+            <p>
+
+                Advanced chili classification using
+                ResNet50, ROI detection, and GradCAM
+                explainability for accurate AI predictions.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="/detect" class="btn-primary">
+
+                    Start Detection
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <a href="/history" class="btn-secondary">
+                    View History
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="hero-right">
+
+            <div class="image-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1588252303782-cb80119abd6d?q=80&w=1200&auto=format&fit=crop"
+                    alt="Chili"
+                />
+
+                <div class="floating-card">
+
+                    <div>
+
+                        <small>Prediction</small>
+
+                        <h3>Chili</h3>
+
+                    </div>
+
+                    <div>
+
+                        <small>Confidence</small>
+
+                        <h3>98.7%</h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================== -->
+    <!-- FEATURES -->
+    <!-- ===================== -->
+
+    <section class="features">
+
+        <h2>Intelligent Detection Features</h2>
+
+        <p class="section-subtitle">
+            Built with deep learning and computer vision technologies.
+        </p>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-crop-simple"></i>
+
+                <h3>ROI Detection</h3>
+
+                <p>
+                    Select specific chili regions
+                    for precise classification.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-brain"></i>
+
+                <h3>ResNet50 Model</h3>
+
+                <p>
+                    Fine-tuned transfer learning
+                    architecture for classification.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-fire"></i>
+
+                <h3>GradCAM Heatmap</h3>
+
+                <p>
+                    Explainable AI visualization
+                    of neural network attention.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                <h3>Detection History</h3>
+
+                <p>
+                    Save and review all
+                    previous detections.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================== -->
+    <!-- HOW IT WORKS -->
+    <!-- ===================== -->
+
+    <section class="workflow">
+
+        <h2>How It Works</h2>
+
+        <div class="workflow-grid">
+
+            <div class="workflow-card">
+                <span>1</span>
+                <h3>Upload Image</h3>
+            </div>
+
+            <div class="workflow-card">
+                <span>2</span>
+                <h3>Select ROI</h3>
+            </div>
+
+            <div class="workflow-card">
+                <span>3</span>
+                <h3>AI Prediction</h3>
+            </div>
+
+            <div class="workflow-card">
+                <span>4</span>
+                <h3>Generate GradCAM</h3>
+            </div>
+
+            <div class="workflow-card">
+                <span>5</span>
+                <h3>Save Results</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================== -->
+    <!-- STATS -->
+    <!-- ===================== -->
+
+    <section class="stats">
+
+        <div class="stat-card">
+            <h2>98%</h2>
+            <p>Model Accuracy</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>50+</h2>
+            <p>Training Epochs</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>AI</h2>
+            <p>GradCAM Explainability</p>
+        </div>
+
+    </section>
+
+    <!-- ===================== -->
+    <!-- FOOTER -->
+    <!-- ===================== -->
+
+    <footer>
+
+        <p>
+            Pablo, Hannah Shane COM231
+        </p>
+
+        <p>
+            Deep Learning • Computer Vision • Explainable AI
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

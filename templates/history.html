@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Detection History</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/css/history.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-pepper-hot"></i>
+
+            <span>ChiliVision AI</span>
+
+        </div>
+
+        <div class="nav-links">
+
+            <a href="/">
+                Home
+            </a>
+
+            <a href="/detect">
+                Detection
+            </a>
+
+            <a
+                href="/history"
+                class="active"
+            >
+                History
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <small>
+            AI DETECTION ARCHIVE
+        </small>
+
+        <h1>
+            Detection History
+        </h1>
+
+        <p>
+            Saved chili classification sessions
+            and GradCAM visualizations.
+        </p>
+
+    </section>
+
+    <!-- FILTERS -->
+
+    <section class="filters">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search prediction..."
+        >
+
+        <select id="sortSelect">
+
+            <option value="newest">
+                Newest First
+            </option>
+
+            <option value="oldest">
+                Oldest First
+            </option>
+
+        </select>
+
+    </section>
+
+    <!-- HISTORY GRID -->
+
+    <section
+        class="history-grid"
+        id="historyGrid"
+    >
+
+        <!-- JS INSERTS -->
+
+    </section>
+
+    <script src="/static/js/history.js"></script>
+
+</body>
+
+</html>

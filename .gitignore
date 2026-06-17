@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+static/uploads/
+static/results/
+
+.venv/
+venv/
+
+.env
